@@ -46,10 +46,10 @@ select, input{
     cursor: pointer;
 }
 
-button {
+.convert-button {
     height: 48px;
     width: 100%;
-    border-radius: 5px;
+    border-radius: 30px;
     border: none;
     background-color: #772FD3;
     color: #FFFFFF;
@@ -93,7 +93,7 @@ section {
     font-weight: 400;
 }
 
-.valor-moeda {
+.valor-moeda-to-convert, .valor-moeda-converted {
     color: #555555;
     font-size: 20px;
     font-weight: 700;
