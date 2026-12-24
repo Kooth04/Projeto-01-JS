@@ -51,7 +51,7 @@ select, input{
     width: 100%;
     border-radius: 30px;
     border: none;
-    background-color: #772FD3;
+    background-color: #772fd3;
     color: #FFFFFF;
     font-size: 18px;
     font-weight: 700;
@@ -59,11 +59,12 @@ select, input{
 }
 
 button:hover {
-    opacity: 0.8;
+    opacity: 0.85;
+    transform: scale(1.02);
 }
 
 button:active {
-    opacity: 0.6;
+    opacity: 0.75;
 }
 
 section {
@@ -83,8 +84,14 @@ section {
     gap: 4px;
 }
 
+img {
+    width: 44px;
+}
+
 .seta {
     margin: 15px 0;
+    height: 50px;
+    width: 35px;
 }
 
 .moeda {
